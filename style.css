@@ -11,60 +11,6 @@ body{
     gap: 12px;
 }
 
-.input-box {
-  width: 200px;
-  background-color: rgb(136, 255, 255);
-  border-radius: 20px;
-  padding-left: 18px;
-  padding-top: 10px;
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  flex-direction: column;
-  gap: 4px;
-
-  .payment {
-    label {
-      &:hover {
-        color: blueviolet;
-      }
-    }
-  }
-
-  button {
-    width: 100px;
-    height: 50px;
-    font-size: 20px;
-    text-transform: uppercase;
-    border-radius: 30px;
-    border: none;
-    background-color: cadetblue;
-    transition: all 0.2s ease-in-out;
-
-    &:hover {
-      background-color: black;
-      color: cadetblue;
-      cursor: pointer;
-    }
-  }
-}
-
-.submit {
-  width: 100px;
-  height: 50px;
-  font-size: 20px;
-  text-transform: uppercase;
-  border-radius: 30px;
-  border: none;
-  background-color: cadetblue;
-
-  &:hover {
-    background-color: black;
-    color: cadetblue;
-    cursor: pointer;
-  }
-}
-
 #myButton {
   font-size: 3em;
   padding: 14px 26px;
