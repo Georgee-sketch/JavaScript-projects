@@ -1,22 +1,19 @@
-const myCheckbox = document.getElementById(`myCheckbox`);
-const visaBtn = document.getElementById(`visaBtn`);
-const masterCardBtn = document.getElementById(`mastercardBtn`);
-const payPalBtn = document.getElementById(`payPalBtn`);
+const myText = document.getElementById(`myText`);
 const mySubmit = document.getElementById(`mySubmit`);
-const subResult = document.getElementById(`subResult`);
-const paymentResult = document.getElementById(`paymentResult`);
+const resultElement = document.getElementById(`resultElement`);
+let age;
 
 mySubmit.onclick = function () {
-  if (myCheckbox.checked) {
-    subResult.textContent = `You are subscribed`;
+  age = myText.value;
+  age = Number(age);
+
+  if (age >= 18 && age <= 100) {
+    resultElement.textContent = `მობრძანდი შვილო`;
+  } else if (age < 0) {
+    resultElement.textContent = `დაიბადე და მერე დარეგისტრირდი`;
+  } else if (age >= 100) {
+    resultElement.textContent = `ძაან ხოარ გაგექცა 💔💔`;
   } else {
-    subResult.textContent = `You are not subscribed`;
+    resultElement.textContent = `ბავშვიხარ ჯერ`;
   }
-  if (visaBtn.checked) {
-    paymentResult.textContent = `you are paying with visa`;
-  } else if (masterCardBtn.checked) {
-    paymentResult.textContent = `you are paying with mastercard`;
-  } else if (payPalBtn.checked) {
-    paymentResult.textContent = `you are paying with paypal`;
-  } else paymentResult.textContent = `you must selecet a payment type`;
 };
