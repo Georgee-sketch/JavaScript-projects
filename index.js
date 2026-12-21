@@ -13,7 +13,9 @@ mySubmit.onclick = function () {
     resultElement.textContent = `დაიბადე და მერე დარეგისტრირდი`;
   } else if (age >= 100) {
     resultElement.textContent = `ძაან ხოარ გაგექცა 💔💔`;
-  } else {
+  } else if (age < 18) {
     resultElement.textContent = `ბავშვიხარ ჯერ`;
+  } else {
+    window.alert(`აეეე ჩაწერე შენი ასაკი`);
   }
 };
